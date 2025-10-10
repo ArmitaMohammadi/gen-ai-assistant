@@ -1,0 +1,33 @@
+review_id,review_text,model_output
+REV-1000,Fixed my car's issue immediately. Tracking was accurate and easy.,"```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1001,"The part was a perfect fit! Shipping was incredibly fast, arrived a day early.","```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1002,"The part was a perfect fit! However, the box was completely crushed when it got here.","```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1003,"The instructions were terrible. To make matters worse, took almost three weeks to arrive.","```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1004,"Amazing quality, feels very solid. Shipping was incredibly fast, arrived a day early.","```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1005,"Feels cheaply made. To make matters worse, they sent me the wrong item completely.","{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}"
+REV-1006,"Did the job, nothing special to report.","{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}"
+REV-1007,It's a car part. It works.,"```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1008,"The instructions were terrible. To make matters worse, the box was completely crushed when it got here.","```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1009,"Did not fit my vehicle, despite the website's guarantee. On the bright side, the item was packaged very securely.","{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}"
+REV-1010,Great value for the price. Tracking was accurate and easy.,"```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1011,"Arrived with a piece broken off. On the bright side, the item was packaged very securely.","```json
+{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}
+```"
+REV-1012,"Installation was a breeze. Shipping was incredibly fast, arrived a day early.","{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}"
+REV-1013,"Did not fit my vehicle, despite the website's guarantee. On the bright side, the item was packaged very securely.","{""overall_sentiment"": ""positive"", ""shipping_experience"": ""positive"", ""product_quality"": ""n/a"", ""product_fit"": ""n/a"", ""product_installation"": ""n/a"", ""value_for_money"": ""positive"", ""incorrect_item"": ""n/a""}"
